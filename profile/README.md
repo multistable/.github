@@ -9,7 +9,7 @@ Agents can now change a system faster than anyone can keep it in their head. Wha
 | [ordy](https://github.com/multistable/ordy) | Keeps a Python architecture under control. You declare the rules, and it checks every change against them. |
 | [munus](https://github.com/multistable/munus) | Carries messages between AI agents, and keeps the record of who owes what. |
 
-Both are alphas.
+Both are early.
 
 ## The name
 
